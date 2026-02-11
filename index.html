@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png"
+    href="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/66ff3d77-d15b-485c-a11c-79a5cec805bd_1600w.png">
+  <title>LifeN'Soul Anti-Aging | Life N Soul Wellness Medical Co., Ltd.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-main: #01646a;
+      --color-secondary: #a88752;
+    }
+
+    .nav-link {
+      position: relative;
+      padding: 0.25rem 0;
+      color: #1b1b1b;
+      transition: color 0.2s;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 2px;
+      background: var(--color-secondary);
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover {
+      color: var(--color-main);
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Mobile Drawer */
+    #mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    #mobile-menu.active {
+      transform: translateX(0);
+    }
+
+    /* Navbar scroll state */
+    nav.scrolled {
+      background: rgba(255,255,255,0.97) !important;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    }
+
+    /* Marquee animations */
+    @keyframes marquee-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marquee-right {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+    .marquee-track {
+      width: max-content;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused !important;
+    }
+    
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/10 backdrop-blur-sm">
+      <div class="mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+
+          <!-- Logo Section -->
+          <a href="#" class="flex-shrink-0 flex items-center">
+            <div class="flex items-center gap-3">
+              <img
+                src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/66ff3d77-d15b-485c-a11c-79a5cec805bd_1600w.png"
+                alt="LifeN'Soul" class="h-12 w-auto">
+              <div>
+                <h1 class="text-xl font-bold text-main leading-none">LifeN'Soul</h1>
+                <p class="text-[10px] tracking-[0.2em] text-secondary uppercase">Anti-Aging</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- Desktop Menu (Hidden on Mobile) -->
+          <div class="hidden xl:flex items-center space-x-7 text-sm font-medium text-gray-600">
+            <a href="" class="nav-link">Home</a>
+            <a href="" class="nav-link">Service</a>
+            <a href="" class="nav-link">IV therapy</a>
+            <a href="" class="nav-link">Peptide therapy</a>
+            <a href="" class="nav-link">Stem cell</a>
+            <a href="" class="nav-link">DFPP</a>
+            <a href="" class="nav-link">Membership</a>
+          </div>
+
+          <!-- Action Buttons & Language Switcher -->
+          <div class="hidden xl:flex items-center gap-3">
+            <!-- Language Switcher -->
+            <div class="lang-switcher flex items-center bg-gray-100 rounded-full p-1 text-xs font-bold">
+              <button class="lang-btn bg-main text-white px-3 py-1 rounded-full transition-all"
+                data-lang="en">EN</button>
+              <button class="lang-btn px-3 py-1 text-gray-500 hover:text-main rounded-full transition-all"
+                data-lang="th">TH</button>
+              <button class="lang-btn px-3 py-1 text-gray-500 hover:text-main rounded-full transition-all"
+                data-lang="ja">JA</button>
+            </div>
+
+            <!-- Contact us Button -->
+            <button
+              class="flex items-center gap-2 bg-secondary hover:brightness-110 text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-md hover:shadow-lg transition-all duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.483 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.308 1.656zm6.757-4.242c1.472.873 3.123 1.335 4.814 1.336 5.053 0 9.163-4.11 9.165-9.164 0-2.449-.955-4.755-2.69-6.488-1.731-1.733-4.039-2.69-6.488-2.69-5.056 0-9.165 4.11-9.167 9.164-.001 1.77.462 3.497 1.341 5.018l-.887 3.238 3.31-.869z" />
+              </svg>
+              Contact us
+            </button>
+          </div>
+
+          <!-- Mobile Menu Button (Hamburger) -->
+          <div class="xl:hidden flex items-center">
+            <button id="hamburger-btn" class="text-gray-700 hover:text-main focus:outline-none transition-colors p-1">
+              <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Overlay for Mobile Menu -->
+  <div id="menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden opacity-0 transition-opacity duration-300">
+  </div>
+
+  <!-- Mobile Drawer Menu -->
+  <aside id="mobile-menu" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-[70] shadow-2xl flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 flex justify-between items-center border-b border-gray-100">
+      <div class="flex items-center gap-2">
+        <img
+          src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/66ff3d77-d15b-485c-a11c-79a5cec805bd_1600w.png"
+          alt="Logo" class="h-8 w-auto">
+        <span class="text-lg font-bold text-main">LifeN'Soul</span>
+      </div>
+      <button id="close-btn" class="text-gray-400 hover:text-red-500 transition-colors p-1">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Drawer Links -->
+    <div class="flex-1 overflow-y-auto py-4 px-5 space-y-1">
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1h-2z" />
+        </svg>
+        Home
+      </a>
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+        </svg>
+        Service
+      </a>
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 2v2m8-2v2M3 12h18M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+        IV Therapy
+      </a>
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+        </svg>
+        Peptide Therapy
+      </a>
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+        </svg>
+        Stem Cell
+      </a>
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+        DFPP
+      </a>
+      <a href=""
+        class="mobile-link flex items-center gap-3 py-3 px-3 rounded-lg text-gray-700 font-medium hover:bg-main/5 hover:text-main transition-all">
+        <svg class="h-5 w-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+        </svg>
+        Membership
+      </a>
+
+      <!-- Mobile CTA Buttons -->
+      <div class="pt-6 space-y-3">
+        <button
+          class="w-full flex justify-center items-center gap-2 bg-secondary text-white py-3 rounded-full font-semibold shadow-md hover:brightness-110 transition-all">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.483 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.308 1.656zm6.757-4.242c1.472.873 3.123 1.335 4.814 1.336 5.053 0 9.163-4.11 9.165-9.164 0-2.449-.955-4.755-2.69-6.488-1.731-1.733-4.039-2.69-6.488-2.69-5.056 0-9.165 4.11-9.167 9.164-.001 1.77.462 3.497 1.341 5.018l-.887 3.238 3.31-.869z" />
+          </svg>
+          Contact Us
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Language Selector -->
+    <div class="p-5 border-t border-gray-100 bg-gray-50/50">
+      <p class="text-[10px] uppercase tracking-widest text-gray-400 mb-2 text-center">Language</p>
+      <div
+        class="lang-switcher-mobile flex justify-center items-center gap-1 bg-gray-100 rounded-full p-1 text-xs font-bold">
+        <button class="lang-btn-m bg-main text-white px-4 py-1.5 rounded-full transition-all"
+          data-lang="en">English</button>
+        <button class="lang-btn-m px-4 py-1.5 text-gray-500 hover:text-main rounded-full transition-all"
+          data-lang="th">ไทย</button>
+        <button class="lang-btn-m px-4 py-1.5 text-gray-500 hover:text-main rounded-full transition-all"
+          data-lang="ja">日本語</button>
+      </div>
+    </div>
+  </aside>
+  <section class="min-h-screen">
+    <div class="flex-grow">
+      <section class="relative min-h-screen flex items-center pt-16 md:pt-20">
+        <div class="absolute inset-0 z-0"><img
+            src="https://images.unsplash.com/photo-1769701164899-5844b50c8aec?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="LifeN'Soul Anti-Aging"
+            class="w-full h-full object-cover" width="1920" height="1080" fetchpriority="high" loading="eager"
+            decoding="sync" style="content-visibility: auto;">
+          <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-white/40"></div>
+        </div>
+        <div class="container relative z-10 px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+          <div class="flex items-center gap-8 lg:gap-16">
+            <!-- Left: Text Content -->
+            <div class="flex-1">
+              <div class="max-w-3xl">
+                <p class="animate-fade-in-up text-xs sm:text-sm font-semibold tracking-[0.25em] uppercase text-secondary mb-4">
+                  Home of Precision Longevity &amp; Anti-Aging Medicine</p>
+                <h1
+                  class="animate-fade-in-up text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-main mb-4 leading-[1.1]">
+                  LifeN'Soul <br class="hidden sm:block"><span class="text-secondary">Anti-Aging</span></h1>
+                <div class="w-16 h-1 bg-secondary rounded-full mb-6 animate-fade-in-up"></div>
+                <p class="animate-fade-in-up text-sm md:text-base text-gray-600 mb-8 max-w-2xl leading-relaxed">Our mission is to help
+                  you live better, for longer. We identify the root causes of aging and imbalance at a cellular level to
+                  deliver personalized and proactive healthcare by combining advanced diagnostics with evidence-based
+                  anti-aging principles. Every client receives a customized health roadmap designed to enhance vitality,
+                  prevent disease, and improve overall quality of life.</p>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://wa.me/66919991744" target="_blank"
+                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 group"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-message-circle h-5 w-5 mr-2 group-hover:scale-110 transition-transform">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                  </svg>Contact Us</a>
+                <a href="https://wa.me/66919991744" target="_blank"
+                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-main transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-input bg-main hover:bg-main hover:text-white h-11 rounded-md px-8 text-white">View
+                  All Programs</a>
+              </div>
+            </div>
+            <!-- Right: Doctor Image (Desktop Only) -->
+            <div class="hidden lg:block flex-shrink-0">
+              <div class="flex justify-center items-center">
+                <img src="/img/doctor.png" alt="Doctor"
+                  class="h-[75vh] max-h-[700px] w-auto object-contain drop-shadow-2xl">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+  </div>
+  <!-- Our Expertise / All Programs Section -->
+  <section id="programs" class="py-20 md:py-28 bg-main relative overflow-hidden">
+    <!-- Decorative background elements -->
+    <div class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+    <div class="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12 gap-6">
+        <div>
+          <p class="text-secondary font-semibold text-sm tracking-[0.2em] uppercase mb-3">What We Offer</p>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight">Our Expertise</h2>
+          <div class="w-16 h-1 bg-secondary rounded-full mt-4"></div>
+          <p class="text-white/70 mt-4 max-w-lg text-sm md:text-base">Comprehensive Medical & Wellness Programs designed to restore, rejuvenate, and optimize your health.</p>
+        </div>
+        <!-- Navigation Arrows -->
+        <div class="flex items-center gap-3">
+          <button id="scroll-left"
+            class="w-11 h-11 rounded-full border-2 border-white/30 hover:border-secondary hover:bg-secondary/10 flex items-center justify-center text-white transition-all duration-200">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <button id="scroll-right"
+            class="w-11 h-11 rounded-full border-2 border-secondary bg-secondary/20 hover:bg-secondary/40 flex items-center justify-center text-white transition-all duration-200">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Cards Container -->
+      <div id="programs-carousel" class="flex gap-6 overflow-x-auto pb-6 snap-x snap-mandatory scrollbar-hide" style="-ms-overflow-style:none;scrollbar-width:none;">
+
+        <!-- Card 1: Functional Medicine Consultation -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?q=80&w=800&auto=format&fit=crop"
+              alt="Functional Medicine Consultation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-main text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Consultation</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">Functional Medicine Consultation</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">A personalized, science-based approach that uncovers the root causes of your health issues — such as genetics, nutrition, lifestyle, stress, and toxins.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Hormone Therapy -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=800&auto=format&fit=crop"
+              alt="Hormone Therapy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-secondary text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Therapy</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">Hormone Therapy</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">Bioidentical Hormone Therapy (BHT), a sophisticated treatment aimed at addressing age-related hormone decline and restoring optimal balance.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: IV Therapy -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?q=80&w=800&auto=format&fit=crop"
+              alt="IV Therapy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-main text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">IV Drips</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">IV Therapy</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">Intravenous nutrient therapy delivering vitamins, minerals, and antioxidants directly into your bloodstream for maximum absorption and immediate results.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4: Peptide Therapy -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?q=80&w=800&auto=format&fit=crop"
+              alt="Peptide Therapy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-secondary text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Peptides</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">Peptide Therapy</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">Targeted peptide protocols that stimulate tissue repair, boost immune function, enhance cognitive performance, and promote cellular regeneration.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5: Stem Cell Therapy -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?q=80&w=800&auto=format&fit=crop"
+              alt="Stem Cell Therapy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-main text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Stem Cell</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">Stem Cell Therapy</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">Cutting-edge regenerative medicine using stem cells to repair damaged tissues, reduce inflammation, and rejuvenate your body at the cellular level.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6: DFPP -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?q=80&w=800&auto=format&fit=crop"
+              alt="DFPP" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-secondary text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">DFPP</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">DFPP (Double Filtration Plasmapheresis)</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">Advanced blood purification therapy that removes harmful substances from your plasma, improving circulation and reducing systemic inflammation.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 7: Men's Health -->
+        <div class="min-w-[320px] sm:min-w-[360px] snap-start bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop"
+              alt="Men's Health Program" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-main text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Men's Health</span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-main transition-colors">Men's Health Program</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">Specialized program designed to restore vitality, strength, and drive that define peak performance for men at every stage of life.</p>
+            <a href="#" class="inline-flex items-center gap-1 text-secondary font-semibold text-sm mt-4 hover:gap-2 transition-all">
+              Learn more
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose LifeN'Soul Section -->
+  <section class="py-20 md:py-28 bg-[#FAF8F3] relative overflow-hidden">
+    <div class="absolute top-20 right-0 w-[500px] h-[500px] bg-main/5 rounded-full translate-x-1/2 blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-secondary/5 rounded-full -translate-x-1/2 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-16">
+        <p class="text-secondary font-semibold text-sm tracking-[0.2em] uppercase mb-3">What Sets Us Apart</p>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Why Choose <span class="text-main">LifeN'Soul</span></h2>
+        <div class="w-16 h-1 bg-secondary rounded-full mt-5 mx-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <!-- Left Column: Feature List -->
+        <div class="space-y-8">
+          <div class="flex gap-5 group">
+            <div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main group-hover:scale-105 transition-all duration-300">
+              <svg class="w-7 h-7 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-gray-900 mb-1">Integrated Care Model</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">Internal health optimization guides external aesthetic results. We treat the whole person, not just symptoms.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-5 group">
+            <div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main group-hover:scale-105 transition-all duration-300">
+              <svg class="w-7 h-7 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-gray-900 mb-1">Expert Medical Team</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">Experts in anti-aging science, preventive medicine, and medical aesthetics with years of specialized experience.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-5 group">
+            <div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main group-hover:scale-105 transition-all duration-300">
+              <svg class="w-7 h-7 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-gray-900 mb-1">Evidence-Based &amp; Safe</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">Treatments supported by scientific research and clinical data, ensuring the highest standards of safety and efficacy.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-5 group">
+            <div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main group-hover:scale-105 transition-all duration-300">
+              <svg class="w-7 h-7 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-gray-900 mb-1">A True Health Partnership</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">Ongoing guidance, education, and personalized support throughout your entire wellness journey with us.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Highlight Cards -->
+        <div class="space-y-6">
+          <div class="bg-white rounded-2xl p-7 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:-translate-y-1">
+            <div class="flex items-start justify-between mb-4">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-main bg-main/10 px-3 py-1 rounded-full">Privacy</span>
+              <div class="w-10 h-10 rounded-xl bg-main/5 flex items-center justify-center">
+                <svg class="w-5 h-5 text-main" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Private &amp; Supportive Environment</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Your goals are heard, respected, and prioritized in a comfortable, confidential setting.</p>
+          </div>
+
+          <div class="bg-gradient-to-br from-main to-main/80 rounded-2xl p-7 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+            <div class="flex items-start justify-between mb-4">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-secondary bg-white/20 px-3 py-1 rounded-full">Prevention</span>
+              <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
+                <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Proactive &amp; Preventive Focus</h3>
+            <p class="text-sm text-white/80 leading-relaxed">Building resilience and vitality — before disease begins. We focus on prevention over intervention.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-7 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:-translate-y-1">
+            <div class="flex items-start justify-between mb-4">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-secondary bg-secondary/10 px-3 py-1 rounded-full">Technology</span>
+              <div class="w-10 h-10 rounded-xl bg-secondary/5 flex items-center justify-center">
+                <svg class="w-5 h-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Advanced Diagnostics &amp; Technology</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">State-of-the-art equipment and cutting-edge diagnostic tools to create your personalized health roadmap.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews / Testimonials Section -->
+  <section class="py-20 md:py-28 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-14">
+      <div class="text-center">
+        <p class="text-secondary font-semibold text-sm tracking-[0.2em] uppercase mb-3">Testimonials</p>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">What Our Clients Say</h2>
+        <div class="w-16 h-1 bg-secondary rounded-full mt-5 mx-auto"></div>
+      </div>
+    </div>
+
+    <!-- Marquee Row 1 (scroll left) -->
+    <div class="relative mb-6">
+      <div class="marquee-track flex gap-6" style="animation: marquee-left 40s linear infinite;">
+        <!-- Card set 1 (duplicated for seamless loop) -->
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=1" alt="Sarah M." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Sarah M.</p>
+              <p class="text-xs text-gray-400">Bangkok, Thailand</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"The IV therapy sessions have been life-changing. I feel more energized and my skin looks better than ever. The team is incredibly professional."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=11" alt="Takeshi K." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Takeshi K.</p>
+              <p class="text-xs text-gray-400">Tokyo, Japan</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"Came from Japan specifically for the stem cell therapy. The results exceeded my expectations. World-class medical care in a warm environment."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=5" alt="Linda W." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Linda W.</p>
+              <p class="text-xs text-gray-400">Sydney, Australia</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"The peptide therapy program improved my sleep, energy, and mental clarity within weeks. Truly a holistic approach to health and longevity."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=8" alt="Michael R." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Michael R.</p>
+              <p class="text-xs text-gray-400">London, UK</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"DFPP treatment was a game-changer for my chronic inflammation. The doctors explained everything clearly and I felt safe the entire time."</p>
+        </div>
+
+        <!-- Duplicate set for seamless loop -->
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=1" alt="Sarah M." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Sarah M.</p>
+              <p class="text-xs text-gray-400">Bangkok, Thailand</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"The IV therapy sessions have been life-changing. I feel more energized and my skin looks better than ever. The team is incredibly professional."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=11" alt="Takeshi K." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Takeshi K.</p>
+              <p class="text-xs text-gray-400">Tokyo, Japan</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"Came from Japan specifically for the stem cell therapy. The results exceeded my expectations. World-class medical care in a warm environment."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=5" alt="Linda W." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Linda W.</p>
+              <p class="text-xs text-gray-400">Sydney, Australia</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"The peptide therapy program improved my sleep, energy, and mental clarity within weeks. Truly a holistic approach to health and longevity."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=8" alt="Michael R." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Michael R.</p>
+              <p class="text-xs text-gray-400">London, UK</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"DFPP treatment was a game-changer for my chronic inflammation. The doctors explained everything clearly and I felt safe the entire time."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marquee Row 2 (scroll right) -->
+    <div class="relative">
+      <div class="marquee-track flex gap-6" style="animation: marquee-right 45s linear infinite;">
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=32" alt="Napat S." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Napat S.</p>
+              <p class="text-xs text-gray-400">Chiang Mai, Thailand</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"ประทับใจมากค่ะ ทีมแพทย์ดูแลดีมาก ผลลัพธ์จากการทำ IV Therapy เห็นผลชัดเจน ผิวพรรณดีขึ้น นอนหลับสบายขึ้น"</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=15" alt="James L." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">James L.</p>
+              <p class="text-xs text-gray-400">Singapore</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"As a health-conscious executive, I needed a clinic that understands longevity. LifeN'Soul's hormone therapy restored my energy and focus completely."</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=20" alt="Yuki T." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Yuki T.</p>
+              <p class="text-xs text-gray-400">Osaka, Japan</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"素晴らしいクリニックです。スタッフの対応が丁寧で、最先端の治療を受けることができました。必ずまた来ます。"</p>
+        </div>
+
+        <div class="review-card min-w-[340px] bg-[#FAF8F3] rounded-2xl p-6 border border-gray-100 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/48?img=25" alt="Emma C." class="w-11 h-11 rounded-full object-cover ring-2 ring-secondary/30">
+            <div>
+              <p class="font-bold text-gray-900 text-sm">Emma C.</p>
+              <p class="text-xs text-gray-400">New York, USA</p>
+            </div>
+          </div>
+          <div class="flex gap-0.5 text-secondary">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">"I flew in from NYC for a comprehensive health assessment. The functional medicine consultation was thorough and the follow-up care is exceptional."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fade edges -->
+    <div class="pointer-events-none absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-white to-transparent z-10"></div>
+    <div class="pointer-events-none absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-white to-transparent z-10"></div>
+  </section>
+
+  <!-- Visit Our Clinic Section -->
+  <section class="py-20 md:py-28 bg-[#FAF8F3]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <!-- Left: Info -->
+        <div>
+          <p class="text-secondary font-semibold text-sm tracking-[0.2em] uppercase mb-3">Find Us</p>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-4">Visit Our Clinic</h2>
+          <div class="w-16 h-1 bg-secondary rounded-full mb-6"></div>
+          <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-10 max-w-lg">Conveniently located in Chon Buri. Experience our world-class facilities designed for your comfort, privacy, and well-being.</p>
+
+          <div class="space-y-6">
+            <!-- Location -->
+            <div class="flex items-start gap-4 group">
+              <div class="flex-shrink-0 w-12 h-12 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main transition-all duration-300">
+                <svg class="w-5 h-5 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-0.5">Our Location</h4>
+                <p class="text-sm text-gray-500">1/44 M.6 Naklua, Banglamung, Chonburi 20150</p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start gap-4 group">
+              <div class="flex-shrink-0 w-12 h-12 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main transition-all duration-300">
+                <svg class="w-5 h-5 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-0.5">Contact Us</h4>
+                <a href="tel:0935919289" class="text-sm text-gray-500 hover:text-main transition-colors">093 591 9289</a>
+              </div>
+            </div>
+
+            <!-- Line -->
+            <div class="flex items-start gap-4 group">
+              <div class="flex-shrink-0 w-12 h-12 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main transition-all duration-300">
+                <svg class="w-5 h-5 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-0.5">Line Official</h4>
+                <p class="text-sm text-gray-500">Line: @lifensoul</p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-start gap-4 group">
+              <div class="flex-shrink-0 w-12 h-12 rounded-2xl bg-main/10 flex items-center justify-center group-hover:bg-main transition-all duration-300">
+                <svg class="w-5 h-5 text-main group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-0.5">Opening Hours</h4>
+                <p class="text-sm text-gray-500">Open Daily 10.00 - 19.00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Google Map -->
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-200 h-[400px] lg:h-[480px]">
+          <iframezz
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7776.7904170232!2d100.904776!3d12.946544!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3102bfb371a4a271%3A0xc5ec99d7bd381b73!2sLifeN%E2%80%99Soul%20Anti-Aging!5e0!3m2!1sen!2sth!4v1770780898225!5m2!1sen!2sth"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" class="w-full h-full"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-main text-white">
+    <!-- Main Footer -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-3 mb-5">
+            <img
+              src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/66ff3d77-d15b-485c-a11c-79a5cec805bd_1600w.png"
+              alt="LifeN'Soul" class="h-12 w-auto brightness-0 invert">
+            <div>
+              <h3 class="text-xl font-bold leading-none">LifeN'Soul</h3>
+              <p class="text-[10px] tracking-[0.2em] text-secondary uppercase">Anti-Aging</p>
+            </div>
+          </div>
+          <p class="text-sm font-semibold text-white/90 mb-2">Life N Soul Wellness Medical Co., Ltd.</p>
+          <p class="text-sm text-white/60 leading-relaxed">Redefining aging through science and personalized care. Advanced diagnostics, hormone optimization, and cellular therapies for a longer, healthier life.</p>
+        </div>
+
+        <!-- Services Column -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-secondary mb-6">Services</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Functional Medicine</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Hormone Therapy</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Men's Health</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Women's Health</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">IV Nutrition Therapy</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">NAD+ Therapy</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Peptide Therapy</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Stem Cell Therapy</a></li>
+          </ul>
+        </div>
+
+        <!-- More Services Column -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-secondary mb-6">Programs</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Pain Management</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Weight Management</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Advanced Laboratory</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Chelation Therapy</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">NK Cell Therapy</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">DFPP</a></li>
+            <li><a href="#" class="text-sm text-white/60 hover:text-white transition-colors">Longevity &amp; Preventive Medicine</a></li>
+          </ul>
+        </div>
+
+        <!-- Get In Touch Column -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-secondary mb-6">Get In Touch</h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span class="text-sm text-white/60">1/44 M.6 Naklua, Banglamung, Chonburi 20150</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <a href="tel:0935919289" class="text-sm text-white/60 hover:text-white transition-colors">093 591 9289</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+              <span class="text-sm text-white/60">Line: @lifensoul</span>
+            </li>
+          </ul>
+
+          <!-- Social Links -->
+          <div class="flex items-center gap-3 mt-8">
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-secondary flex items-center justify-center transition-all duration-200">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-secondary flex items-center justify-center transition-all duration-200">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://wa.me/66919991744" target="_blank" class="w-10 h-10 rounded-full bg-white/10 hover:bg-secondary flex items-center justify-center transition-all duration-200">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.483 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.308 1.656zm6.757-4.242c1.472.873 3.123 1.335 4.814 1.336 5.053 0 9.163-4.11 9.165-9.164 0-2.449-.955-4.755-2.69-6.488-1.731-1.733-4.039-2.69-6.488-2.69-5.056 0-9.165 4.11-9.167 9.164-.001 1.77.462 3.497 1.341 5.018l-.887 3.238 3.31-.869z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+          <p class="text-xs text-white/40 leading-relaxed text-center md:text-left">The information provided on this website is for educational purposes only and is not intended as medical advice. Please consult with our physicians for personalized medical recommendations.</p>
+          <p class="text-xs text-white/40 whitespace-nowrap">&copy; 2026 Life N Soul Wellness Medical Co., Ltd. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    $(document).ready(function () {
+      const $mobileMenu = $('#mobile-menu');
+      const $overlay = $('#menu-overlay');
+      const $nav = $('nav');
+
+      // Open mobile menu
+      function openMenu() {
+        $overlay.removeClass('hidden');
+        setTimeout(() => $overlay.css('opacity', 1), 10);
+        $mobileMenu.addClass('active');
+        $('body').addClass('overflow-hidden');
+      }
+
+      // Close mobile menu
+      function closeMenu() {
+        $overlay.css('opacity', 0);
+        setTimeout(() => $overlay.addClass('hidden'), 300);
+        $mobileMenu.removeClass('active');
+        $('body').removeClass('overflow-hidden');
+      }
+
+      // Event Listeners
+      $('#hamburger-btn').on('click', openMenu);
+      $('#close-btn, #menu-overlay').on('click', closeMenu);
+
+      // Close menu when clicking a mobile link
+      $('.mobile-link').on('click', closeMenu);
+
+      // Desktop language switcher
+      $('.lang-switcher .lang-btn').on('click', function () {
+        $(this).siblings().removeClass('bg-main text-white').addClass('text-gray-500');
+        $(this).addClass('bg-main text-white').removeClass('text-gray-500');
+      });
+
+      // Mobile language switcher
+      $('.lang-switcher-mobile .lang-btn-m').on('click', function () {
+        $(this).siblings().removeClass('bg-main text-white').addClass('text-gray-500');
+        $(this).addClass('bg-main text-white').removeClass('text-gray-500');
+      });
+
+      // Navbar scroll effect
+      $(window).on('scroll', function () {
+        if ($(this).scrollTop() > 20) {
+          $nav.addClass('scrolled');
+        } else {
+          $nav.removeClass('scrolled');
+        }
+      });
+
+      // Programs carousel scroll
+      const $carousel = $('#programs-carousel');
+      const scrollAmount = 380;
+      $('#scroll-right').on('click', function () {
+        $carousel.animate({ scrollLeft: $carousel.scrollLeft() + scrollAmount }, 300);
+      });
+      $('#scroll-left').on('click', function () {
+        $carousel.animate({ scrollLeft: $carousel.scrollLeft() - scrollAmount }, 300);
+      });
+    });
+  </script>
+</body>
+
+</html>
